@@ -1,0 +1,3 @@
+Hello DEFINITIONS ::= BEGIN
+    Mensagem ::= UTF8String
+END

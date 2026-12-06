@@ -1,0 +1,7 @@
+{
+  "type": "record",
+  "name": "Hello",
+  "fields": [
+    { "name": "mensagem", "type": "string" }
+  ]
+}

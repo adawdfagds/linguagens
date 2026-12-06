@@ -1,0 +1,4 @@
+body::before {
+  content: "Hello, World!";
+  font-size: 2rem;
+}
